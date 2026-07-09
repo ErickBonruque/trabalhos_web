@@ -129,3 +129,6 @@ big-data-atividade-01/venv/
 big-data-atividade-01/.venv/
 big-data-atividade-01/etl_star_schema.py
 big-data-atividade-01/star_schema_csvs/fact_enem_scores.csv
+
+# banheiros-utfpr virou repositorio proprio (github.com/ErickBonruque/banheiros-utfpr)
+banheiros-utfpr/
